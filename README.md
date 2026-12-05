@@ -500,4 +500,6 @@ If you find this project useful, educational, or interesting:
 
 ## License
 
-This project is licensed under the [MIT License](LICENSE).
+The project code is licensed under the [MIT License](LICENSE).
+
+The [obesity dataset](https://doi.org/10.24432/C5H31Z) by Fabio Mendoza Palechor and Alexis De la Hoz Manotas (2019), distributed through the UCI Machine Learning Repository, is licensed separately under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
